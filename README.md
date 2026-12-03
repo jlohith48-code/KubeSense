@@ -266,8 +266,3 @@ git commit -m "feat: complete KubeSense AI observability platform"
 git branch -M main
 git push -u origin main
 ```
-
----
-
-## 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
